@@ -1737,7 +1737,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-sanling",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6b/WSCI_2026_Sanling.png/revision/latest?cb=20260924112553"
   },
   {
     "name": "Diable",
@@ -1929,7 +1929,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-yinova",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/65/Yinova.png/revision/latest?cb=20261113151613"
   },
   {
     "name": "Tarzan",
@@ -2013,7 +2013,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-xby",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3f/TES.C_XBY_2026_Split_2.png/revision/latest?cb=20260616180328"
   },
   {
     "name": "HongQ",
@@ -2109,7 +2109,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-later",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b7/TES.C_Later_AM_2025_2.png/revision/latest?cb=20250622131421"
   },
   {
     "name": "Ming",
@@ -2565,7 +2565,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-banye",
-    "image": ""
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/OMG_banye_NEST_2024.png/revision/latest?cb=20241214094132"
   },
   {
     "name": "ycx",
