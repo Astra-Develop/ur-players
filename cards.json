@@ -3379,28 +3379,27 @@
     "image": "https://assets.sheepesports.com/esports/lol/players/Doggo.png"
   },
   {
-    "name": "BrokenBlade",
-    "nationality": "de",
-    "league": "LEC",
-    "team": "Movistar KOI",
-    "role": "Top",
-    "overall": 86,
+    "name": "Canyon",
+    "nationality": "kr",
+    "league": "LCK",
+    "team": "Hanwha Life Esports",
+    "role": "Jungle",
+    "overall": 91,
     "rarity": "blockbuster",
     "marketeable": true,
-    "id": "blockbuster-brokenblade",
-    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/G2_BrokenBlade_2026_Split_1.png/revision/latest?cb=20260117092520"
+    "id": "blockbuster-canyon",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/55/GEN_Canyon_2026_Split_1.png/revision/latest?cb=20260122171322"
   },
   {
-    "name": "SkewMond",
-    "nationality": "fr",
-    "league": "LEC",
-    "team": "Karmine Corp",
-    "role": "Jungle",
-    "overall": 87,
+    "name": "Zeus",
+    "nationality": "kr",
+    "league": "LCK",
+    "team": "T1",
+    "role": "Top",
+    "overall": 91,
     "rarity": "blockbuster",
     "marketeable": true,
-    "id": "blockbuster-skewmond",
-    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/00/G2_SkewMond_2026_Split_1.png/revision/latest?cb=20260117092529"
+    "id": "blockbuster-zeus",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cf/HLE_Zeus_2026_Split_1.png/revision/latest?cb=20260122172844"
   }
-
 ]
