@@ -600,4 +600,189 @@
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/VIT_Fleshy_2026_Split_3.png/revision/latest?cb=20260724192350"
   }
 
+
+
+
+
+  ,
+  {
+    "name": "Elyoya",
+    "nationality": "es",
+    "league": "LEC",
+    "team": "Movistar KOI",
+    "role": "Jungle",
+    "overall": 89,
+    "rarity": "spotlight",
+    "marketeable": false,
+    "id": "spotlight-elyoya",
+    "image": "https://i.imgur.com/fRUgdKq.png"
+  },
+  {
+    "name": "ShowMaker",
+    "nationality": "kr",
+    "league": "LCK",
+    "team": "Dplus KIA",
+    "role": "Mid",
+    "overall": 90,
+    "rarity": "spotlight",
+    "marketeable": false,
+    "id": "spotlight-showmaker",
+    "image": "https://i.imgur.com/BE7ehAC.png"
+  },
+  {
+    "name": "Inspired",
+    "nationality": "pl",
+    "league": "LCS",
+    "team": "LYON",
+    "role": "Jungle",
+    "overall": 89,
+    "rarity": "spotlight",
+    "marketeable": false,
+    "id": "spotlight-inspired",
+    "image": "https://i.imgur.com/ySxzaAm.png"
+  },
+  {
+    "name": "TheShy",
+    "nationality": "kr",
+    "league": "LPL",
+    "team": "Invictus Gaming",
+    "role": "Top",
+    "overall": 90,
+    "rarity": "spotlight",
+    "marketeable": false,
+    "id": "spotlight-theshy",
+    "image": "https://i.imgur.com/IhdpYqj.png"
+  },
+  {
+    "name": "JunJia",
+    "nationality": "tw",
+    "league": "LCP",
+    "team": "CTBC Flying Oyster",
+    "role": "Jungle",
+    "overall": 89,
+    "rarity": "spotlight",
+    "marketeable": false,
+    "id": "base-junjia",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/54/JDG_JunJia_2026_Split_1.png/revision/latest?cb=20260328112250"
+  },
+  {
+    "name": "MaRin",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Top",
+    "overall": 94,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-marin",
+    "image": "https://i.imgur.com/wA1nZZd.png"
+  },
+  {
+    "name": "Smeb",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Top",
+    "overall": 93,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-smeb",
+    "image": "https://i.imgur.com/8UdWcMJ.png"
+  },
+  {
+    "name": "Bengi",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Jungle",
+    "overall": 94,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-bengi",
+    "image": "https://i.imgur.com/xn4kQY3.png"
+  },
+  {
+    "name": "Ambition",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Jungle",
+    "overall": 93,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-ambition",
+    "image": "https://i.imgur.com/ll7ALv4.png"
+  },
+  {
+    "name": "xPeke",
+    "nationality": "es",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Mid",
+    "overall": 92,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-xpeke",
+    "image": "https://i.imgur.com/neXdRBl.png"
+  },
+  {
+    "name": "PawN",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Mid",
+    "overall": 93,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-pawn",
+    "image": "https://i.imgur.com/sveDA6B.png"
+  },
+  {
+    "name": "Uzi",
+    "nationality": "cn",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "ADC",
+    "overall": 94,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-uzi",
+    "image": "https://i.imgur.com/AA5ZzjF.png"
+  },
+  {
+    "name": "WeiXiao",
+    "nationality": "cn",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "ADC",
+    "overall": 93,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-weixiao",
+    "image": "https://i.imgur.com/8qB13cA.png"
+  },
+  {
+    "name": "MadLife",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Support",
+    "overall": 94,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-madlife",
+    "image": "https://i.imgur.com/mSt4xFi.png"
+  },
+  {
+    "name": "Mata",
+    "nationality": "kr",
+    "league": "Legacy",
+    "team": "Legacy",
+    "role": "Support",
+    "overall": 95,
+    "rarity": "legacy",
+    "marketeable": true,
+    "id": "legacy-mata",
+    "image": "https://i.imgur.com/oJ1qnta.png"
+  }
 ]
