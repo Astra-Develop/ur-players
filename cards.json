@@ -3413,5 +3413,65 @@
     "marketeable": true,
     "id": "blockbuster-brokenblade",
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/G2_BrokenBlade_2026_Split_1.png/revision/latest?cb=20260117092520"
+  },
+  {
+    "name": "Naak Nako",
+    "nationality": "tr",
+    "league": "LCS",
+    "team": "LYON",
+    "role": "Top",
+    "overall": 86,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-naaknako",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/34/VIT_Naak_Nako_2026_Split_3.png/revision/latest?cb=20260724192355"
+  },
+  {
+    "name": "Massu",
+    "nationality": "ca",
+    "league": "LCS",
+    "team": "Shopify Rebellion",
+    "role": "ADC",
+    "overall": 83,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-massu",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/FLY_Massu_2026_Split_1.png/revision/latest?cb=20260124041058"
+  },
+  {
+    "name": "Tian",
+    "nationality": "cn",
+    "league": "LPL",
+    "team": "Anyone's Legend",
+    "role": "Jungle",
+    "overall": 87,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-tian",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/92/TES_Tian_2026_Split_2.png/revision/latest?cb=20260501040950"
+  },
+  {
+    "name": "Elk",
+    "nationality": "cn",
+    "league": "LPL",
+    "team": "Invictus Gaming",
+    "role": "ADC",
+    "overall": 89,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-elk",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/WBG_Elk_2026_Split_1.png/revision/latest?cb=20260328182558"
+  },
+  {
+    "name": "Flakked",
+    "nationality": "es",
+    "league": "LES",
+    "team": "Movistar KOI Fenix",
+    "role": "ADC",
+    "overall": 83,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-flakked",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0e/GX_Flakked_2026_Split_3.png/revision/latest?cb=20260724143840"
   }
 ]
