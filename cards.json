@@ -1509,7 +1509,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-horder",
-    "image": ""
+    "image": "https://i.imgur.com/bgfA1ie.png"
   },
   {
     "name": "HamBak",
@@ -1581,7 +1581,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-kryra",
-    "image": ""
+    "image": "https://i.imgur.com/h2ykmAg.png"
   },
   {
     "name": "Toasty",
@@ -1653,7 +1653,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-phymini",
-    "image": ""
+    "image": "https://i.imgur.com/Kgbb4bH.png"
   },
   {
     "name": "Yakkey",
@@ -1677,7 +1677,7 @@
     "rarity": "base",
     "marketeable": true,
     "id": "base-mixtsure",
-    "image": ""
+    "image": "https://i.imgur.com/TEZ4HJE.png"
   }
 
 
