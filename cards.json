@@ -3401,5 +3401,17 @@
     "marketeable": true,
     "id": "blockbuster-zeus",
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cf/HLE_Zeus_2026_Split_1.png/revision/latest?cb=20260122172844"
+  },
+  {
+    "name": "BrokenBlade",
+    "nationality": "de",
+    "league": "LEC",
+    "team": "Movistar KOI",
+    "role": "Top",
+    "overall": 86,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-brokenblade",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/G2_BrokenBlade_2026_Split_1.png/revision/latest?cb=20260117092520"
   }
 ]
