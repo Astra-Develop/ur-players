@@ -3364,5 +3364,31 @@
     "marketeable": true,
     "id": "legacy-mata",
     "image": "https://i.imgur.com/oJ1qnta.png"
+  },
+
+  {
+    "name": "Doggo",
+    "nationality": "tw",
+    "league": "LEC",
+    "team": "Fnatic",
+    "role": "ADC",
+    "overall": 84,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-doggo",
+    "image": "https://assets.sheepesports.com/esports/lol/players/Doggo.png"
+  },
+  {
+    "name": "BrokenBlade",
+    "nationality": "de",
+    "league": "LEC",
+    "team": "Movistar KOI",
+    "role": "Top",
+    "overall": 86,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-brokenblade",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/G2_BrokenBlade_2026_Split_1.png/revision/latest?cb=20260117092520"
   }
+
 ]
