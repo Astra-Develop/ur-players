@@ -3046,6 +3046,138 @@
     "marketeable": true,
     "id": "base-eddie",
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7a/TSW_Eddie_2026_Split_2.png/revision/latest?cb=20260721172242"
+  },
+  {
+    "name": "Kozi",
+    "nationality": "pl",
+    "league": "LES",
+    "team": "UCAM Esports",
+    "role": "Top",
+    "overall": 79,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-kozi",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/42/UCAM_Kozi_2026_Split_2.webp/revision/latest?cb=20260624043816"
+  },
+  {
+    "name": "Shift",
+    "nationality": "pl",
+    "league": "LES",
+    "team": "UCAM Esports",
+    "role": "Jungle",
+    "overall": 77,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-shift",
+    "image": "https://i.imgur.com/AYMxwhs.png"
+  },
+  {
+    "name": "Wolorz",
+    "nationality": "pl",
+    "league": "LES",
+    "team": "UCAM Esports",
+    "role": "Mid",
+    "overall": 78,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-wolorz",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/42/EIQ_Wolorz_2025.png/revision/latest/scale-to-width-down/664?cb=20260314212928"
+  },
+  {
+    "name": "Andariel",
+    "nationality": "tr",
+    "league": "LES",
+    "team": "UCAM Esports",
+    "role": "ADC",
+    "overall": 80,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-andariel",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/UCAM_ANDARIEL_2026_Split_2.webp/revision/latest?cb=20260624043808"
+  },
+  {
+    "name": "Enoch",
+    "nationality": "hr",
+    "league": "LES",
+    "team": "UCAM Esports",
+    "role": "Support",
+    "overall": 76,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-enoch",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/65/STR_Enoch_2022_Split_1.png/revision/latest/scale-to-width-down/664?cb=20220120161422"
+  },
+  {
+    "name": "APP",
+    "nationality": "rs",
+    "league": "LES",
+    "team": "GIANTX iTero",
+    "role": "Top",
+    "overall": 77,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-app",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c1/LUP_APP_2024_Split_2.png/revision/latest/scale-to-width-down/664?cb=20240608063406"
+  },
+  {
+    "name": "Legolas",
+    "nationality": "es",
+    "league": "LES",
+    "team": "GIANTX iTero",
+    "role": "ADC",
+    "overall": 79,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-legolas",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d2/BAR_Legolas_2026_Split_2.webp/revision/latest?cb=20260624043700"
+  },
+  {
+    "name": "NightSlayer",
+    "nationality": "ua",
+    "league": "LES",
+    "team": "Movistar KOI Fenix",
+    "role": "Top",
+    "overall": 81,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-nightslayer",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f6/MKF_NightSlayer_2026_Split_2.webp/revision/latest?cb=20260624043752"
+  },
+  {
+    "name": "XnS",
+    "nationality": "tr",
+    "league": "LES",
+    "team": "Movistar KOI Fenix",
+    "role": "Jungle",
+    "overall": 81,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-xns",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/43/BGT_XnS_2024_Split_2.png/revision/latest?cb=20240618155423"
+  },
+  {
+    "name": "OMON",
+    "nationality": "cz",
+    "league": "LES",
+    "team": "Movistar KOI Fenix",
+    "role": "Mid",
+    "overall": 82,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-omon",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f0/GL_OMON_2026_Split_1.png/revision/latest/scale-to-width-down/664?cb=20260622172721"
+  },
+  {
+    "name": "Flakked",
+    "nationality": "es",
+    "league": "LES",
+    "team": "Movistar KOI Fenix",
+    "role": "ADC",
+    "overall": 83,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-flakked",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0e/GX_Flakked_2026_Split_3.png/revision/latest?cb=20260724143840"
   }
 
 
