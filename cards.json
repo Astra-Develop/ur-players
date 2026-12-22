@@ -3389,6 +3389,18 @@
     "marketeable": true,
     "id": "blockbuster-brokenblade",
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/G2_BrokenBlade_2026_Split_1.png/revision/latest?cb=20260117092520"
+  },
+  {
+    "name": "SkewMond",
+    "nationality": "fr",
+    "league": "LEC",
+    "team": "Karmine Corp",
+    "role": "Jungle",
+    "overall": 87,
+    "rarity": "blockbuster",
+    "marketeable": true,
+    "id": "blockbuster-skewmond",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/00/G2_SkewMond_2026_Split_1.png/revision/latest?cb=20260117092529"
   }
 
 ]
