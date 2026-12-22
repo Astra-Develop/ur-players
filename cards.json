@@ -3430,6 +3430,90 @@
     "marketeable": true,
     "id": "base-enosh",
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/da/DNS.C_Enosh_2026_Split_1.png/revision/latest?cb=20260122150855"
+  },
+    {
+    "name": "Shelfmade",
+    "nationality": "de",
+    "league": "PRM",
+    "team": "G2 NORD",
+    "role": "Top",
+    "overall": 81,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-shelfmade",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2b/G2N_Shelfmade_2026_Split_1.png/revision/latest?cb=20261115144047"
+  },
+  {
+    "name": "Markoon",
+    "nationality": "nl",
+    "league": "PRM",
+    "team": "G2 NORD",
+    "role": "Jungle",
+    "overall": 82,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-markoon",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3d/G2N_Markoon_2026_Split_1.png/revision/latest?cb=20261115144046"
+  },
+  {
+    "name": "Mercy9",
+    "nationality": "tr",
+    "league": "PRM",
+    "team": "G2 NORD",
+    "role": "Mid",
+    "overall": 80,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-mercy9",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/19/HRTS_Mercy9_2026_Split_2.webp/revision/latest?cb=20260624043731"
+  },
+  {
+    "name": "Exofeng",
+    "nationality": "bg",
+    "league": "PRM",
+    "team": "G2 NORD",
+    "role": "ADC",
+    "overall": 80,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-exofeng",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/10/BDG_Exofeng_2025_Split_1.png/revision/latest?cb=20250404164610"
+  },
+  {
+    "name": "Zoelys",
+    "nationality": "fr",
+    "league": "PRM",
+    "team": "G2 NORD",
+    "role": "Support",
+    "overall": 82,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-zoelys",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5f/GL_Zoelys_2026_Split_1.png/revision/latest/scale-to-width-down/603?cb=20260622172653"
+  },
+  {
+    "name": "Empyros",
+    "nationality": "gr",
+    "league": "PRM",
+    "team": "Eintracht Spandau",
+    "role": "Top",
+    "overall": 79,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-empyros",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e4/FNC_Empyros_2026_Split_2.png/revision/latest?cb=20260721165226"
+  },
+  {
+    "name": "Lurox",
+    "nationality": "de",
+    "league": "PRM",
+    "team": "Eintracht Spandau",
+    "role": "Jungle",
+    "overall": 80,
+    "rarity": "base",
+    "marketeable": true,
+    "id": "base-lurox",
+    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/13/HRTS_Lurox_2026_Split_2.webp/revision/latest?cb=20260624043729"
   }
 
 
