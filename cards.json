@@ -4186,17 +4186,5 @@
     "marketeable": true,
     "id": "blockbuster-flakked",
     "image": "https://i.ibb.co/Y7GQYtVm/image-11.png"
-  },
-  {
-    "name": "Peyz",
-    "nationality": "kr",
-    "league": "LCK",
-    "team": "T1",
-    "role": "ADC",
-    "overall": 92,
-    "rarity": "pentakill",
-    "marketeable": true,
-    "id": "pentakill-peyz",
-    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e9/T1_Peyz_2026_LCK_Cup.png/revision/latest?cb=20260122163320"
   }
 ]
