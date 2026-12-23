@@ -4186,5 +4186,17 @@
     "marketeable": true,
     "id": "blockbuster-flakked",
     "image": "https://i.ibb.co/Y7GQYtVm/image-11.png"
+  },
+  {
+    "name": "Flakked",
+    "nationality": "es",
+    "league": "LES",
+    "team": "Movistar KOI Fenix",
+    "role": "ADC",
+    "overall": 87,
+    "rarity": "takenotes",
+    "marketeable": true,
+    "id": "takenotes-flakked",
+    "image": "https://i.ibb.co/Y7GQYtVm/image-11.png"
   }
 ]
