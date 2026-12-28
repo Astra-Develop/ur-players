@@ -2628,18 +2628,6 @@
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3a/OMG_Hery_2026_Split_1.png/revision/latest"
   },
   {
-    "name": "Tianzhen",
-    "nationality": "cn",
-    "league": "LPL",
-    "team": "Xi Lai Gaming",
-    "role": "Jungle",
-    "overall": 79,
-    "rarity": "base",
-    "marketeable": true,
-    "id": "base-tianzhen",
-    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/30/IG_Tianzhen_2024_Split_1.png/revision/latest"
-  },
-  {
     "name": "Renard",
     "nationality": "cn",
     "league": "LPL",
@@ -2650,18 +2638,6 @@
     "marketeable": true,
     "id": "base-renard",
     "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4d/IG_Renard_2026_Split_1.png/revision/latest"
-  },
-  {
-    "name": "Banye",
-    "nationality": "cn",
-    "league": "LPL",
-    "team": "Xi Lai Gaming",
-    "role": "ADC",
-    "overall": 77,
-    "rarity": "base",
-    "marketeable": true,
-    "id": "base-banye",
-    "image": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/OMG_banye_NEST_2024.png/revision/latest?cb=20241214094132"
   },
   {
     "name": "ycx",
